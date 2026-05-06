@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "name": "Cheese Burger",
+    "price": "₹149",
+    "category": "Burger",
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+  },
+  {
+    "id": 2,
+    "name": "Italian Pizza",
+    "price": "₹249",
+    "category": "Pizza",
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591"
+  },
+  {
+    "id": 3,
+    "name": "French Fries",
+    "price": "₹99",
+    "category": "Snacks",
+    "image": "https://images.unsplash.com/photo-1576107232684-1279f390859f"
+  },
+  {
+    "id": 4,
+    "name": "Chicken Wrap",
+    "price": "₹169",
+    "category": "Snacks",
+    "image": "https://images.unsplash.com/photo-1606755962773-d324e2a7a0f1"
+  },
+  {
+    "id": 5,
+    "name": "Veg Salad Bowl",
+    "price": "₹139",
+    "category": "Meals",
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+  },
+  {
+    "id": 6,
+    "name": "Grilled Sandwich",
+    "price": "₹129",
+    "category": "Snacks",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af"
+  },
+  {
+    "id": 7,
+    "name": "Chocolate Ice Cream",
+    "price": "₹89",
+    "category": "Ice Cream",
+    "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb"
+  },
+  {
+    "id": 8,
+    "name": "Vanilla Cone",
+    "price": "₹69",
+    "category": "Ice Cream",
+    "image": "https://images.unsplash.com/photo-1570197788417-0e82375c9371"
+  },
+  {
+    "id": 9,
+    "name": "Mango Juice",
+    "price": "₹79",
+    "category": "Juice",
+    "image": "https://images.unsplash.com/photo-1623065422902-30a2d299bbe4"
+  },
+  {
+    "id": 10,
+    "name": "Orange Juice",
+    "price": "₹89",
+    "category": "Juice",
+    "image": "https://images.unsplash.com/photo-1600271886742-f049cd5bba3f"
+  },
+  {
+    "id": 11,
+    "name": "Cold Coffee",
+    "price": "₹109",
+    "category": "Refreshment",
+    "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735"
+  },
+  {
+    "id": 12,
+    "name": "Lemon Soda",
+    "price": "₹59",
+    "category": "Refreshment",
+    "image": "https://images.unsplash.com/photo-1581006852262-e4307cf6283a"
+  },
+  {
+    "id": 13,
+    "name": "Paneer Burger",
+    "price": "₹159",
+    "category": "Burger",
+    "image": "https://images.unsplash.com/photo-1550547660-d9450f859349"
+  },
+  {
+    "id": 14,
+    "name": "Chicken Burger",
+    "price": "₹189",
+    "category": "Burger",
+    "image": "https://images.unsplash.com/photo-1571091718767-18b5b1457add"
+  },
+  {
+    "id": 15,
+    "name": "Farmhouse Pizza",
+    "price": "₹269",
+    "category": "Pizza",
+    "image": "https://images.unsplash.com/photo-1594007654729-407eedc4be65"
+  },
+  {
+    "id": 16,
+    "name": "Pepperoni Pizza",
+    "price": "₹299",
+    "category": "Pizza",
+    "image": "https://images.unsplash.com/photo-1534308983496-4fabb1a015ee"
+  },
+  {
+    "id": 17,
+    "name": "Veg Noodles",
+    "price": "₹149",
+    "category": "Meals",
+    "image": "https://images.unsplash.com/photo-1612929633738-8fe44f7ec841"
+  },
+  {
+    "id": 18,
+    "name": "Chicken Fried Rice",
+    "price": "₹179",
+    "category": "Meals",
+    "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19"
+  },
+  {
+    "id": 19,
+    "name": "Taco Wrap",
+    "price": "₹159",
+    "category": "Snacks",
+    "image": "https://images.unsplash.com/photo-1565299585323-38174c4a6471"
+  },
+  {
+    "id": 20,
+    "name": "Potato Wedges",
+    "price": "₹119",
+    "category": "Snacks",
+    "image": "https://images.unsplash.com/photo-1630384060421-cb20d0e0649d"
+  },
+  {
+    "id": 21,
+    "name": "Strawberry Shake",
+    "price": "₹129",
+    "category": "Refreshment",
+    "image": "https://images.unsplash.com/photo-1577805947697-89e18249d767"
+  },
+  {
+    "id": 22,
+    "name": "Chocolate Shake",
+    "price": "₹139",
+    "category": "Refreshment",
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699"
+  },
+  {
+    "id": 23,
+    "name": "Butterscotch Scoop",
+    "price": "₹99",
+    "category": "Ice Cream",
+    "image": "https://images.unsplash.com/photo-1557142046-c704a3adf364"
+  },
+  {
+    "id": 24,
+    "name": "Black Currant Ice Cream",
+    "price": "₹109",
+    "category": "Ice Cream",
+    "image": "https://images.unsplash.com/photo-1488900128323-21503983a07e"
+  },
+  {
+    "id": 25,
+    "name": "Watermelon Juice",
+    "price": "₹89",
+    "category": "Juice",
+    "image": "https://images.unsplash.com/photo-1622597467836-f3285f2131b8"
+  },
+  {
+    "id": 26,
+    "name": "Pineapple Juice",
+    "price": "₹99",
+    "category": "Juice",
+    "image": "https://images.unsplash.com/photo-1613478223719-2ab802602423"
+  },
+  {
+    "id": 27,
+    "name": "Hot Brownie",
+    "price": "₹149",
+    "category": "Dessert",
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c"
+  },
+  {
+    "id": 28,
+    "name": "Donut Box",
+    "price": "₹129",
+    "category": "Dessert",
+    "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b"
+  },
+  {
+    "id": 29,
+    "name": "Masala Tea",
+    "price": "₹49",
+    "category": "Refreshment",
+    "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3"
+  },
+  {
+    "id": 30,
+    "name": "Cappuccino",
+    "price": "₹119",
+    "category": "Refreshment",
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93"
+  }
+]
